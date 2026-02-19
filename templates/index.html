@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Butterfly Species Predictor</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+  <div class="container">
+    <h1>Butterfly Species<br>Predictor</h1>
+    <div class="box-wrapper">
+      <div class="upload-box" id="uploadBox">
+        <input type="file" id="fileInput" accept="image/*" hidden>
+        <img id="previewImage" style="display:none;" />
+
+        <div id="uploadContent">
+          <div class="icon">
+            <img src="{{ url_for('static', filename='images/upload-icon.png') }}" alt="upload icon">
+          </div>
+          <p class="title">Drag and drop image file here</p>
+
+          <div class="or">or</div>
+
+          <button type="button">Browse files</button>
+        </div>
+      </div>
+    </div>
+    <button type="button" id="predictBtn">Predict Species</button>
+
+    <div class="result-box" id="resultBox">
+      <h1>Prediction Result</h1>
+      <h1 id="species0">Output</h1>
+      <div class="species-list">
+        <div class="species1">
+          <p class="name">Species1_Name</p>
+          <p class="percentage">100%</p>
+        </div>
+        <div class="species2">
+          <p class="name">Species2_Name</p>
+          <p class="percentage">100%</p>
+        </div>
+        <div class="species3">
+          <p class="name">Species3_Name</p>
+          <p class="percentage">100%</p>
+        </div>
+        <div class="species4">
+          <p class="name">Species4_Name</p>
+          <p class="percentage">100%</p>
+        </div>
+        <div class="species5">
+          <p class="name">Species5_Name</p>
+          <p class="percentage">100%</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+
+</html>
